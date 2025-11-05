@@ -65,6 +65,6 @@ resource "aws_instance" "web" {
               EOF
 
   tags = {
-    Name = "TerraformDemoInstance"
+    Name = "TerraformDemoInstance-v2"
   }
 }
